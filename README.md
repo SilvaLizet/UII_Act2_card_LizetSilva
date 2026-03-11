@@ -1,16 +1,10 @@
-# myapp
+# my app
 
-A new Flutter project.
+# mi prompt a la AI
 
-## Getting Started
+lenguaje dart flutter nivel principiante, en una columna insertar 3 filas y en cada fila una tarjeta (card), en cada tarjeta (una imagen desde la red colocada a la izquierda, a la derecha una columna con dos filas y en la primera fila un titulo, en la segunda fila un subtitulo, los textos alineados a la izquierda), la tarjeta con sombreado, utiliza una paleta de colores atractiva, crear la clase productos con los atributos ( titulo, subtitulo y img_url) crear una lista de diccionarios por cada tarjeta . proporciona el codigo correspondiente en un solo archivo.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Mi diseño 
+![alt text](image-1.png)
+# Ejemplo
+![alt text](image.png)
